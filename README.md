@@ -17,7 +17,7 @@ brew tap Johannes-Berggren/tap
 
 ### Limit Lifeboat
 
-Current version: **1.3.2**
+Current version: **1.4.0**
 
 ```bash
 brew install --cask Johannes-Berggren/tap/limit-lifeboat
