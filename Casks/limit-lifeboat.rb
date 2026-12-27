@@ -1,6 +1,6 @@
 cask "limit-lifeboat" do
-  version "1.4.0"
-  sha256 "880be129fb9a1674e65f1e9c3268f158047ef6ac131cda3abb9292607c5f4769"
+  version "1.5.0"
+  sha256 "028ac3382d05bfaea93c592ec8165849f87520deb2b00d499dfe5a60953e18e4"
 
   url "https://github.com/Johannes-Berggren/limit-lifeboat/releases/download/v#{version}/Limit-Lifeboat-#{version}-arm64.dmg"
   name "Limit Lifeboat"
