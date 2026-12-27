@@ -17,7 +17,10 @@ brew tap Johannes-Berggren/tap
 
 ### Limit Lifeboat
 
-Current version: **1.4.0**
+Current version: **1.5.0**
+
+If Homebrew reports an untrusted tap, review the [Limit Lifeboat cask](Casks/limit-lifeboat.rb).
+To trust just this cask, run `brew trust --cask johannes-berggren/tap/limit-lifeboat` before installing.
 
 ```bash
 brew install --cask Johannes-Berggren/tap/limit-lifeboat
